@@ -31,6 +31,7 @@ https://bitrix.lookfort.com/_dev_/sheet_export.php
 ```
 Клас знаходиться в `local/php_interface/include/clases/BitrixSheetImporter.php`
 
+
 ## Завдання 3
 Ендпоінт було реалізовано з допомогою кастомного Bitrix REST API. Для цього був реалізований клас для 
 кастомного API (файл `local/php_interface/include/events/CustomRestAPI.php`)
@@ -43,3 +44,12 @@ https://bitrix.lookfort.com/_dev_/sheet_export.php
 ```
 https://bitrix.lookfort.com/_dev_/get_companies.php
 ```
+
+## Завдання 4
+OpenCart MVC-файли (розміщуються в установці OpenCart):
+- `open_cart/model/order.php`
+- `open_cart/controller/order.php`
+
+В класі моделі прописаний SQL запит який витягує з таблиці `order` всі сутності 
+з полем `order_id`. А в контроллері вже данна модель обробляється і вертає результат 
+у вигляді масива.
