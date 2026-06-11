@@ -2,6 +2,23 @@
 use Bitrix\Crm\CompanyTable;
 
 /**
+ * Load all files from folder
+ *
+ * @param string $pathDirectory
+ * @return void
+ */
+function loadCatalog(string $pathDirectory): void
+{
+    if (is_dir($pathDirectory)) {
+        $directory = new RecursiveDirectoryIterator($pathDirectory);
+        $iterator = new RecursiveIteratorIterator($directory);
+        foreach ($iterator as $entry)
+            if ($entry->isFile())
+                require_once $entry->getPathname();
+    }
+}
+
+/**
  * Get Company Ids by custom filter
  *
  * @param array $arFilter
